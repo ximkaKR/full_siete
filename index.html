@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VAG Service — автосервіс ВАГ у Кривому Розі: ходова, двигуни, 3D розвал, вібростенд</title>
+<meta name="description" content="Преміальний сервіс для Audi, Volkswagen, Škoda, SEAT, Porsche. Ремонт ходової та двигунів, 3D розвал-сходження від 600 грн, вібростенд, оригінальні запчастини та якісні аналоги.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E🔧%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Russo+One&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#07080a;--s1:#0e1013;--s2:#14171b;--text:#eef0f3;--muted:#8d96a1;--line:#ffffff17;--accent:#e4002b;--gold:#c9a96a;--tg:#229ed9;--vb:#7360f2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;background:var(--bg);height:100%}
+body{margin:0;min-height:100%;background:radial-gradient(1200px 600px at 80% -10%,#e4002b1f,transparent 60%),var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Russo One","Arial Black",Impact,sans-serif;font-weight:400;letter-spacing:.5px;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.6vw,54px);margin-bottom:14px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:600;margin-bottom:18px}
+.eyebrow:before{content:"";width:36px;height:1px;background:var(--gold)}
+.sub{color:var(--muted);max-width:620px;margin:0 0 44px;font-size:17px}
+section{padding:110px 0;position:relative}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 28px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid transparent;cursor:pointer;font-family:inherit;color:#fff;background:var(--accent);transition:.3s;box-shadow:0 10px 30px #e4002b44}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px #e4002b77}
+.btn.ghost{background:#ffffff0a;border-color:#ffffff30;box-shadow:none;backdrop-filter:blur(10px)}
+.btn.ghost:hover{background:#ffffff18}
+.btn.tg{background:var(--tg);box-shadow:none}.btn.vb{background:var(--vb);box-shadow:none}
+.btn.sm{padding:10px 18px;font-size:14px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;backdrop-filter:blur(18px);background:#07080acc;border-bottom:1px solid var(--line)}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#07080acc;backdrop-filter:blur(18px);z-index:49}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.logo{font-family:"Russo One",Impact,sans-serif;font-size:26px;letter-spacing:2px;text-transform:uppercase}
+.logo span{color:var(--accent)}
+nav{display:flex;gap:26px;font-size:14px;color:#c9cfd6}
+nav a{position:relative;padding:6px 0;transition:.2s}
+nav a:hover{color:#fff}
+nav a:after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--accent);transition:.3s}
+nav a:hover:after{width:100%}
+.hphone{font-weight:700;font-size:15px}
+.hero{padding:90px 0 70px;overflow:hidden}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(38px,6.4vw,80px);margin-bottom:24px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),#ff6a3d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:19px;color:#b6bdc6;max-width:540px;margin:0 0 34px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hvis{position:relative}
+.hvis:before{content:"";position:absolute;inset:-2px;border-radius:28px;background:linear-gradient(140deg,var(--accent),transparent 40%,var(--gold));opacity:.5;filter:blur(1px)}
+.hvis img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:26px;display:block}
+.badge{position:absolute;left:-22px;bottom:34px;background:#0e1013e6;backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:16px;padding:16px 20px}
+.badge b{display:block;font-family:"Russo One";font-size:26px;color:var(--gold);font-weight:400}
+.badge small{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:70px}
+.stats div{background:var(--s1);padding:26px}
+.stats b{display:block;font-family:"Russo One";font-size:34px;font-weight:400}
+.stats span{color:var(--muted);font-size:14px}
+.mq{border-block:1px solid var(--line);padding:22px 0;overflow:hidden;background:var(--s1)}
+.mq div{display:flex;gap:60px;white-space:nowrap;width:max-content;animation:mq 30s linear infinite;font-family:"Russo One";font-size:22px;color:#ffffff40;letter-spacing:3px;text-transform:uppercase}
+@keyframes mq{to{transform:translateX(-50%)}}
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:linear-gradient(180deg,var(--s2),var(--s1));border:1px solid var(--line);border-radius:22px;padding:32px;transition:.4s;position:relative;overflow:hidden}
+.card:hover{border-color:#e4002b66;transform:translateY(-6px);box-shadow:0 24px 60px #0008}
+.card .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:#e4002b1f;color:var(--accent);font-size:24px;margin-bottom:22px}
+.card h3{font-size:22px;margin-bottom:10px}
+.card p{color:var(--muted);margin:0 0 16px;font-size:15px}
+.card ul{margin:0;padding:0;list-style:none;color:#c4cad2;font-size:14px}
+.card li{padding:7px 0;border-top:1px solid var(--line)}
+.card .pr{display:block;margin-top:16px;color:var(--gold);font-weight:700}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.split img{width:100%;border-radius:24px;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--line)}
+.checks{list-style:none;padding:0;margin:24px 0 30px}
+.checks li{padding:11px 0 11px 34px;position:relative;border-bottom:1px solid var(--line);color:#c9cfd6}
+.checks li:before{content:"✓";position:absolute;left:0;top:11px;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;display:grid;place-items:center}
+.alt{background:var(--s1);border-block:1px solid var(--line)}
+.tbl{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--s1)}
+.tbl .scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:520px}
+th,td{padding:18px 26px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);background:#ffffff06}
+td.p{font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+tr.h td{background:#e4002b14;font-family:"Russo One";letter-spacing:1px;color:#fff}
+.note{font-size:14px;color:var(--muted);margin-top:16px}
+.steps{counter-reset:s}
+.step:before{counter-increment:s;content:"0" counter(s);font-family:"Russo One";font-size:44px;color:#ffffff1f;display:block;margin-bottom:12px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gal figure{margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.gal figure:nth-child(1),.gal figure:nth-child(6){grid-column:span 2}
+.gal img{width:100%;height:100%;min-height:260px;aspect-ratio:1;object-fit:cover;display:block;transition:.6s}
+.gal figure:hover img{transform:scale(1.06)}
+details{background:var(--s2);border:1px solid var(--line);border-radius:16px;padding:20px 26px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary:after{content:"+";color:var(--accent);font-size:22px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{margin:14px 0 0;color:var(--muted)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.phone{font-family:"Russo One";font-size:clamp(28px,4vw,42px);display:block;margin:8px 0 20px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+form{display:grid;gap:12px;margin-top:10px}
+input{width:100%;padding:16px 20px;border-radius:14px;border:1px solid var(--line);background:var(--s2);color:var(--text);font:inherit}
+input:focus{outline:1px solid var(--accent)}
+.map{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--s2)}
+.map iframe{display:block;width:100%;height:380px;border:0;filter:invert(.92) hue-rotate(180deg) saturate(.6)}
+.map .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 20px}
+.maplinks{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:#07080af2;backdrop-filter:blur(16px);border-top:1px solid var(--line)}
+.dock a{flex:1;padding:13px 6px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:90px;background:#14171b;border:1px solid var(--vb);color:#fff;padding:14px 20px;border-radius:14px;font-weight:600;z-index:70;display:none;max-width:92%;text-align:center}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.mq div{animation:none}}
+@media (max-width:960px){nav{display:none}.hg,.split,.contact{grid-template-columns:1fr}.g3{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}.badge{left:12px}}
+@media (max-width:640px){section{padding:72px 0}.g3,.g2{grid-template-columns:1fr}.dock{display:flex}body{padding-bottom:76px}.hphone,header .btn{display:none}.hero{padding-top:50px}th,td{padding:14px 16px}}
+
+.pre{position:fixed;inset:0;z-index:100;background:radial-gradient(600px 400px at 50% 45%,#e4002b26,#07080a 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transition:opacity .7s,visibility .7s}
+.pre.out{opacity:0;visibility:hidden}
+.pre svg{max-width:78vw;height:auto}
+#ticks line{stroke:#6b747f}#ticks line.rz{stroke:#e4002b}#ticks text{fill:#aab2bc;font-size:9px;font-family:Inter,sans-serif}#ticks text.rz{fill:#e4002b}
+.pv{fill:#fff;font-family:"Russo One",Impact,sans-serif;font-size:26px}.pl{fill:#8d96a1;font-size:7px;letter-spacing:2px;font-family:Inter,sans-serif}
+.pn{font-family:"Russo One",Impact,sans-serif;font-size:22px;letter-spacing:3px;text-transform:uppercase}.pn span{color:var(--accent)}
+body.ld{overflow:hidden}
+.page{display:none}.page.on{display:block}
+nav a.on{color:#fff}nav a.on:after{width:100%}
+.phead{padding:80px 0 20px}.phead h1{font-size:clamp(34px,5.4vw,68px);margin-bottom:18px}.phead .lead{font-size:19px;color:#b6bdc6;max-width:640px;margin:0}
+.st4{grid-template-columns:repeat(4,1fr)}.nar{max-width:860px}
+a.card{display:block}
+.eq img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;margin-bottom:18px;display:block;transition:.6s}.eq:hover img{transform:scale(1.03)}.eq{overflow:hidden}.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.pair img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;border:1px solid var(--line);display:block}.pair figcaption{color:var(--muted);font-size:14px;margin-top:10px}.pair figure{margin:0}@media (max-width:640px){.pair{grid-template-columns:1fr}}
+.band{border-top:1px solid var(--line);background:var(--s1);padding:56px 0}.band .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}.band h3{font-size:clamp(24px,3.4vw,38px)}
+@media (max-width:960px){header .wrap{flex-wrap:wrap;height:auto;padding:12px 24px;gap:10px}nav{display:flex;order:3;width:100%;overflow-x:auto;gap:22px;white-space:nowrap;padding-bottom:6px}.st4{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.st4{grid-template-columns:1fr}.phead{padding-top:44px}}
+</style>
+</head>
+<body>
+<div class="pre" id="pre" aria-hidden="true">
+<svg viewBox="0 0 200 200" width="300" height="300"><circle cx="100" cy="100" r="94" fill="none" stroke="#ffffff14" stroke-width="2"/><g id="ticks"></g><g id="needle" transform="rotate(135 100 100)"><line x1="100" y1="100" x2="168" y2="100" stroke="#e4002b" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="100" r="9" fill="#14171b" stroke="#e4002b" stroke-width="3"/></g><text x="100" y="138" text-anchor="middle" class="pv"><tspan id="pv">0</tspan>%</text><text x="100" y="152" text-anchor="middle" class="pl">RPM × 1000</text></svg>
+<div class="pn"><span>VAG</span> Service</div>
+</div>
+
+<header><div class="wrap">
+<a class="logo" href="#home"><span>VAG</span> Service</a>
+<nav><a href="#home">Головна</a><a href="#service">Автосервіс</a><a href="#alignment">Розвал</a><a href="#vibro">Вібростенд</a><a href="#parts">Запчастини</a><a href="#contacts">Контакти</a></nav>
+<div style="display:flex;align-items:center;gap:18px"><a class="hphone" data-tel></a><a class="btn sm" href="#contacts">Записатися</a></div>
+</div></header>
+
+<main>
+<div class="page on" id="home">
+<div class="hero"><div class="wrap">
+<div class="hg">
+<div>
+<span class="eyebrow">Сервіс для Audi · VW · Škoda · SEAT · Porsche</span>
+<h1>Точність, яку <em>відчуває</em> кермо</h1>
+<p class="lead">Преміальний автосервіс для власників авто групи VAG у Кривому Розі: ходова, двигуни, 3D розвал-сходження, вібростенд і запчастини з гарантією.</p>
+<div class="cta"><a class="btn" href="#contacts">Записатися на сервіс</a><a class="btn ghost" href="#alignment">3D розвал від 600 грн</a></div>
+</div>
+<div class="hvis rv"><img src="images/photo-01.jpg" alt="Автосервіс VAG Service"><div class="badge"><b>від 600 грн</b><small>3D розвал, одна вісь</small></div></div>
+</div>
+<div class="stats rv"><div><b>15+</b><span>років досвіду з VAG</span></div><div><b>3D</b><span>стенд Hunter зі звітом</span></div><div><b>30 хв</b><span>розвал-сходження</span></div><div><b>100%</b><span>погодження кошторису</span></div></div>
+</div></div>
+<div class="mq"><div><span>Audi</span><span>Volkswagen</span><span>Škoda</span><span>SEAT</span><span>Cupra</span><span>Porsche</span><span>Audi</span><span>Volkswagen</span><span>Škoda</span><span>SEAT</span><span>Cupra</span><span>Porsche</span></div></div>
+<section><div class="wrap">
+<span class="eyebrow">Напрямки</span><h2 class="rv">Що ми робимо</h2><p class="sub rv">Оберіть напрямок, щоб побачити всі деталі, ціни та відповіді на питання.</p>
+<div class="grid g2">
+<a class="card rv" href="#service"><div class="ic">⚙️</div><h3>Автосервіс</h3><p>Ремонт ходової, двигунів, технічне обслуговування, діагностика.</p><span class="pr">Детальніше →</span></a>
+<a class="card rv" href="#alignment"><div class="ic">🎯</div><h3>3D розвал-сходження</h3><p>Стенд Hunter, звіт «до» і «після», від 30 хвилин.</p><span class="pr">від 600 грн →</span></a>
+<a class="card rv" href="#vibro"><div class="ic">📈</div><h3>Вібростенд</h3><p>Об’єктивна перевірка амортизаторів і підвіски в цифрах.</p><span class="pr">Детальніше →</span></a>
+<a class="card rv" href="#parts"><div class="ic">📦</div><h3>Запчастини</h3><p>Оригінал або якісні аналоги, підбір за VIN-кодом.</p><span class="pr">Детальніше →</span></a>
+</div></div></section>
+<section class="alt"><div class="wrap"><span class="eyebrow">Обладнання</span><h2 class="rv">Працюємо на професійних стендах</h2><p class="sub rv">Реальні фото з нашого боксу: діагностика ходової, вібростенд і фірмовий стенд VAG Service.</p>
+<div class="grid g3">
+<a class="card eq rv" href="#vibro"><img loading="lazy" src="images/two-vibro-stands.jpg" alt="Два вібростенди VibroPro MAX"><h3>Вібростенд</h3><p>Перевірка амортизаторів і підвіски в цифрах.</p><span class="pr">Детальніше →</span></a>
+<a class="card eq rv" href="#service"><img loading="lazy" src="images/steelman-chassisear.jpg" alt="Діагностика ходової Steelman ChassisEAR"><h3>Діагностика ходової</h3><p>Електронний стетоскоп для пошуку стуків і шумів.</p><span class="pr">Детальніше →</span></a>
+<a class="card eq rv" href="#vibro"><img loading="lazy" src="images/x5-vag-stand.jpg" alt="Авто на стенді VAG Service"><h3>Стенд VAG Service</h3><p>Фірмове обладнання нашого сервісу.</p><span class="pr">Детальніше →</span></a>
+</div></div></section>
+<section><div class="wrap">
+<span class="eyebrow">Переваги</span><h2 class="rv">Чому обирають нас</h2><p class="sub"></p>
+<div class="grid g3">
+<div class="card rv"><h3>Спеціалізація VAG</h3><p>Щодня працюємо з Audi, VW, Škoda, SEAT, знаємо їхні типові проблеми.</p></div>
+<div class="card rv"><h3>Без нав’язування</h3><p>Ремонтуємо лише потрібне. Усі роботи й ціну погоджуємо наперед.</p></div>
+<div class="card rv"><h3>Гарантія</h3><p>Надаємо гарантію на виконані послуги та встановлені запчастини.</p></div>
+</div></div></section>
+</div>
+
+<div class="page" id="service">
+<div class="phead"><div class="wrap"><span class="eyebrow">Автосервіс</span><h1>Ремонт і обслуговування VAG</h1><p class="lead">Ходова, двигуни, ТО та діагностика. Повний цикл для вашого авто в одному місці.</p></div></div>
+<section style="padding-top:40px"><div class="wrap"><div class="grid g2">
+<div class="card rv"><div class="ic">⚙️</div><h3>Ремонт ходової</h3><p>Підвіска, амортизатори, важелі, сайлентблоки, рульове керування.</p><ul><li>Діагностика ходової</li><li>Заміна та ремонт вузлів</li><li>Контроль на вібростенді та розвал</li></ul><span class="pr">від 1 грн</span></div>
+<div class="card rv"><div class="ic">🔩</div><h3>Ремонт двигунів</h3><p>TSI, TFSI, TDI, FSI: ремонт і капітальний ремонт.</p><ul><li>Комп’ютерна діагностика</li><li>Ремонт ГБЦ, ГРМ, паливної системи</li><li>Капітальний ремонт</li></ul><span class="pr">від 1 грн</span></div>
+<div class="card rv"><div class="ic">🛠</div><h3>Технічне обслуговування</h3><p>Планове ТО за регламентом виробника.</p><ul><li>Масло та фільтри</li><li>Гальмівна система</li><li>Передпродажна перевірка</li></ul><span class="pr">від 1 грн</span></div>
+<div class="card rv"><div class="ic">🔍</div><h3>Діагностика</h3><p>Знаходимо причину, а не лікуємо симптоми.</p><ul><li>Комп’ютерна діагностика</li><li>Огляд ходової</li><li>Письмовий кошторис</li></ul><span class="pr">від 1 грн</span></div>
+</div>
+<div class="split" style="margin-top:80px"><img class="rv" src="images/steelman-chassisear.jpg" alt="Діагностика ходової Steelman ChassisEAR"><div class="rv"><span class="eyebrow">Діагностика ходової</span><h2 style="font-size:clamp(26px,3.6vw,42px)">Знаходимо стук за хвилини</h2><ul class="checks"><li>Електронний стетоскоп Steelman ChassisEAR: слухаємо кожен вузол підвіски</li><li>Точно визначаємо, звідки йде стук чи скрип</li><li>Показуємо знайдену причину, а не просто називаємо суму</li><li>Міняємо лише те, що справді вийшло з ладу</li></ul><a class="btn" href="#contacts">Записатися на діагностику</a></div></div></div></section>
+<section class="alt"><div class="wrap"><span class="eyebrow">Як ми працюємо</span><h2 class="rv">Чотири кроки без сюрпризів</h2><p class="sub"></p>
+<div class="grid g3 steps st4">
+<div class="card step rv"><h3>Запис</h3><p>Телефон, Telegram чи Viber.</p></div><div class="card step rv"><h3>Діагностика</h3><p>Знаходимо причину й показуємо її.</p></div><div class="card step rv"><h3>Кошторис</h3><p>Погоджуємо роботи й ціну наперед.</p></div><div class="card step rv"><h3>Ремонт і гарантія</h3><p>Виконуємо, видаємо звіт і гарантію.</p></div>
+</div></div></section>
+<section><div class="wrap"><span class="eyebrow">Ціни</span><h2 class="rv">Орієнтовні ціни</h2><p class="sub">Остаточну суму майстер називає перед початком робіт.</p>
+<div class="tbl rv"><div class="scroll"><table><tr><th>Послуга</th><th>Ціна</th></tr><tr><td>Діагностика ходової</td><td class="p">від 1 грн</td></tr><tr><td>Ремонт ходової</td><td class="p">від 1 грн</td></tr><tr><td>Ремонт двигуна</td><td class="p">від 1 грн</td></tr><tr><td>Технічне обслуговування</td><td class="p">від 1 грн</td></tr></table></div></div></div></section>
+<section class="alt"><div class="wrap"><span class="eyebrow">Наша робота</span><h2 class="rv">Реальні фото з нашого боксу</h2><p class="sub"></p>
+<div class="gal rv"><figure><img loading="lazy" src="images/photo-05.jpg" alt=""></figure><figure><img loading="lazy" src="images/photo-06.jpg" alt=""></figure><figure><img loading="lazy" src="images/photo-07.jpg" alt=""></figure><figure><img loading="lazy" src="images/photo-08.jpg" alt=""></figure><figure><img loading="lazy" src="images/photo-09.jpg" alt=""></figure><figure><img loading="lazy" src="images/photo-01.jpg" alt=""></figure><figure><img loading="lazy" src="images/vibropro-panel.jpg" alt="Вібростенд VibroPro MAX"></figure><figure><img loading="lazy" src="images/wheel-on-stand.jpg" alt="Колесо на вібростенді"></figure><figure><img loading="lazy" src="images/steelman-chassisear.jpg" alt="Діагностика ходової"></figure><figure><img loading="lazy" src="images/x5-vag-stand.jpg" alt="Авто на стенді VAG Service"></figure></div></div></section>
+<section><div class="wrap nar"><h2 class="rv">Питання про сервіс</h2><p class="sub"></p>
+<details><summary>Чи погоджуєте ви роботи наперед?</summary><p>Так. Додаткові роботи виконуємо лише з вашої згоди.</p></details>
+<details><summary>Чи є гарантія?</summary><p>Так, ми надаємо гарантію на виконані послуги.</p></details>
+<details><summary>Що, якщо у ходовій є зношені деталі?</summary><p>Покажемо це на діагностиці й скажемо чесно, що потрібно міняти.</p></details>
+</div></section>
+</div>
+
+<div class="page" id="alignment">
+<div class="phead"><div class="wrap"><span class="eyebrow">3D розвал-сходження</span><h1>Кути за заводськими даними</h1><p class="lead">Стенд Hunter зчитує кути безконтактно. Ви бачите звіт «до» і «після», а ціну знаєте до початку робіт.</p></div></div>
+<section style="padding-top:40px"><div class="wrap split">
+<img class="rv" src="images/photo-12.jpg" alt="3D розвал-сходження">
+<div class="rv"><ul class="checks" style="margin-top:0"><li>Від 30 хвилин на одну або дві осі</li><li>База даних більшості марок, зокрема електромобілів</li><li>Розпечатка кутів кожному клієнтові</li><li>Чесний висновок, якщо ходова зношена</li><li>Гарантія на виконану роботу</li></ul><a class="btn" href="#contacts">Записатися на розвал</a></div>
+</div></section>
+<section class="alt"><div class="wrap"><span class="eyebrow">Ознаки</span><h2 class="rv">Коли потрібен розвал-сходження</h2><p class="sub">Якщо впізнали хоча б один пункт, краще записатися.</p>
+<div class="grid g3"><div class="card rv">Авто веде вбік на рівній дорозі</div><div class="card rv">Кермо стоїть криво при русі прямо</div><div class="card rv">Шини зношуються нерівномірно</div><div class="card rv">Після ями, бордюра або ДТП</div><div class="card rv">Після заміни підвіски чи рульових тяг</div><div class="card rv">Вібрація або «плаваюче» кермо</div></div></div></section>
+<section><div class="wrap"><span class="eyebrow">Процес</span><h2 class="rv">Як відбувається регулювання</h2><p class="sub">Чотири кроки, робота займає від 30 хвилин.</p>
+<div class="grid g3 steps st4"><div class="card step rv"><h3>Підготовка</h3><p>Авто піднімають, перевіряють шини, тиск і люфти ходової.</p></div><div class="card step rv"><h3>Замір «до»</h3><p>3D-стенд зчитує кути безконтактно. Ви отримуєте розпечатку.</p></div><div class="card step rv"><h3>Регулювання</h3><p>Майстер виставляє кути за заводськими параметрами вашої марки.</p></div><div class="card step rv"><h3>Звіт «після»</h3><p>Контрольний замір і розпечатка «до/після».</p></div></div></div></section>
+<section class="alt"><div class="wrap"><span class="eyebrow">Ціни</span><h2 class="rv">Ціни без сюрпризів</h2><p class="sub">Усі доплати вказані тут. На місці ціна не зміниться.</p>
+<div class="tbl rv"><div class="scroll"><table><tr><th>Послуга</th><th>1 вісь</th><th>2 осі</th></tr><tr><td>Легкові авто</td><td class="p">від 600 грн</td><td class="p">від 1 200 грн</td></tr><tr><td>Кросовери (паркетники)</td><td class="p">від 600 грн</td><td class="p">від 1 200 грн</td></tr><tr><td>Позашляховики</td><td class="p">від 800 грн</td><td class="p">від 1 600 грн</td></tr><tr><td>Електромобілі</td><td class="p">від 600 грн</td><td class="p">від 1 200 грн</td></tr><tr><td>Діагностика кутів без регулювання</td><td class="p" colspan="2">400 грн</td></tr></table></div></div>
+<p class="note">Остаточну суму майстер називає перед початком робіт. Додаткові роботи виконуються лише з вашої згоди.</p></div></section>
+<section><div class="wrap nar"><h2 class="rv">Питання про розвал</h2><p class="sub"></p>
+<details><summary>Скільки триває розвал-сходження?</summary><p>Від 30 хвилин на одну або дві осі, залежно від стану ходової.</p></details>
+<details><summary>Чим 3D кращий за старі стенди?</summary><p>Він вимірює кути камерами за мішенями на колесах: швидше, точніше, зі звітом.</p></details>
+<details><summary>Як часто потрібно робити розвал-сходження?</summary><p>Орієнтовно раз на рік або кожні 10–15 тисяч км, а також після удару колесом чи ремонту підвіски.</p></details>
+<details><summary>Що, якщо у ходовій є зношені деталі?</summary><p>Покажемо це на діагностиці. На зношеній ходовій регулювання не триматиметься, тому скажемо чесно.</p></details>
+</div></section>
+</div>
+
+<div class="page" id="vibro">
+<div class="phead"><div class="wrap"><span class="eyebrow">Вібростенд</span><h1>Бачимо те, що не видно оком</h1><p class="lead">Вібростенд показує реальний стан амортизаторів і підвіски в цифрах. Без здогадок і зайвих замін.</p></div></div>
+<section style="padding-top:40px"><div class="wrap split">
+<div class="rv"><ul class="checks" style="margin-top:0"><li>Об’єктивна оцінка роботи амортизаторів</li><li>Допомагає знайти причину вібрації та «плаваючого» керма</li><li>Результат фіксуємо й пояснюємо</li><li>Рекомендуємо лише необхідне</li></ul><a class="btn" href="#contacts">Записатися на перевірку</a></div>
+<img class="rv" src="images/two-vibro-stands.jpg" alt="Два вібростенди VibroPro MAX та авто на підйомнику">
+</div></section>
+<section class="alt"><div class="wrap"><span class="eyebrow">Ознаки</span><h2 class="rv">Коли варто перевірити підвіску</h2><p class="sub"></p>
+<div class="grid g3"><div class="card rv">Авто «розгойдується» після ям</div><div class="card rv">Збільшився гальмівний шлях</div><div class="card rv">Стукіт або вібрація при русі</div><div class="card rv">Перед продажем або купівлею авто</div><div class="card rv">Перед розвалом-сходженням</div><div class="card rv">Нерівномірний знос шин</div></div></div></section>
+<section><div class="wrap"><span class="eyebrow">Процес</span><h2 class="rv">Як проходить перевірка</h2><p class="sub"></p>
+<div class="grid g3 steps"><div class="card step rv"><h3>Заїзд на стенд</h3><p>Авто встановлюють на вібростенд.</p></div><div class="card step rv"><h3>Вимірювання</h3><p>Стенд фіксує роботу підвіски під навантаженням.</p></div><div class="card step rv"><h3>Висновок</h3><p>Пояснюємо результат і радимо лише необхідне.</p></div></div></div></section>
+<section class="alt"><div class="wrap"><span class="eyebrow">У роботі</span><h2 class="rv">Вібростенд у нашому боксі</h2><p class="sub"></p>
+<div class="pair rv"><figure><img loading="lazy" src="images/wheel-on-stand.jpg" alt="Колесо на вібростенді"><figcaption>Колесо на вібростенді під час перевірки</figcaption></figure><figure><img loading="lazy" src="images/x5-vag-stand.jpg" alt="Авто на стенді VAG Service"><figcaption>Авто на фірмовому стенді VAG Service</figcaption></figure><figure><img loading="lazy" src="images/vibropro-panel.jpg" alt="Панель вібростенда VibroPro MAX"><figcaption>Панель керування VibroPro MAX</figcaption></figure></div></div></section>
+<section><div class="wrap"><span class="eyebrow">Ціни</span><h2 class="rv">Вартість</h2><p class="sub"></p>
+<div class="tbl rv"><div class="scroll"><table><tr><th>Послуга</th><th>Ціна</th></tr><tr><td>Перевірка на вібростенді</td><td class="p">від 1 грн</td></tr><tr><td>Перевірка перед розвалом</td><td class="p">від 1 грн</td></tr></table></div></div></div></section>
+<section class="alt"><div class="wrap nar"><h2 class="rv">Питання про вібростенд</h2><p class="sub"></p>
+<details><summary>Що показує вібростенд?</summary><p>Стан амортизаторів і підвіски під навантаженням в об’єктивних цифрах.</p></details>
+<details><summary>Скільки триває перевірка?</summary><p>Зазвичай це коротка процедура. Точний час підкажемо під час запису.</p></details>
+</div></section>
+</div>
+
+<div class="page" id="parts">
+<div class="phead"><div class="wrap"><span class="eyebrow">Запчастини</span><h1>Оригінал або якісний аналог</h1><p class="lead">Продаємо запчастини й працюємо з ними самі. Пояснюємо різницю та пропонуємо варіант під ваш бюджет.</p></div></div>
+<section style="padding-top:40px"><div class="wrap"><div class="grid g2">
+<div class="card rv"><div class="ic">🏷</div><h3>Оригінальні запчастини</h3><p>Заводська якість і точна відповідність вашому VIN.</p><ul><li>Підбір за VIN-кодом</li><li>Гарантія виробника</li><li>Відповідність каталогу VAG</li></ul></div>
+<div class="card rv"><div class="ic">✅</div><h3>Якісні аналоги</h3><p>Перевірені бренди. Розумна економія без втрати ресурсу.</p><ul><li>Тільки перевірені виробники</li><li>Доступніша ціна</li><li>Гарантія на встановлення</li></ul></div>
+</div></div></section>
+<section class="alt"><div class="wrap"><span class="eyebrow">Ціни</span><h2 class="rv">Вартість</h2><p class="sub"></p>
+<div class="tbl rv"><div class="scroll"><table><tr><th>Позиція</th><th>Ціна</th></tr><tr><td>Оригінальні запчастини</td><td class="p">від 1 грн</td></tr><tr><td>Якісні аналоги</td><td class="p">від 1 грн</td></tr></table></div></div></div></section>
+<section><div class="wrap nar"><h2 class="rv">Питання про запчастини</h2><p class="sub"></p>
+<details><summary>Оригінал чи аналог: що обрати?</summary><p>Підкажемо за VIN і вашим бюджетом. Для відповідальних вузлів радимо оригінал або перевірені аналоги першого ряду.</p></details>
+<details><summary>Чи є гарантія на запчастини?</summary><p>Так, надаємо гарантію на встановлені запчастини.</p></details>
+</div></section>
+</div>
+
+<div class="page" id="contacts">
+<section><div class="wrap contact">
+<div><span class="eyebrow">Контакти</span><h2>Запис і контакти</h2>
+<a class="phone" data-tel></a>
+<div class="row"><a class="btn" data-tel-btn>📞 Зателефонувати</a><a class="btn tg" data-tg>Telegram</a><a class="btn vb" data-vb>Viber</a></div>
+<p><b>Адреса:</b> <span data-addr></span><br><b>Графік:</b> Пн–Пт 9:00–17:00, Сб 9:00–15:00</p>
+<form onsubmit="return false"><input id="n" placeholder="Ім’я"><input id="c" placeholder="Марка, модель і рік авто"><a class="btn tg" data-tg-form>Надіслати в Telegram</a></form>
+</div>
+<div><div class="map"><iframe src="https://www.google.com/maps?q=47.945226,33.400623&z=17&hl=uk&output=embed" title="Карта VAG Service" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<div class="bar"><b data-addr></b><a class="btn sm" data-route>Маршрут →</a></div></div>
+<div class="maplinks"><a class="btn sm ghost" data-route>Google Maps</a><a class="btn sm ghost" data-waze>Waze</a><a class="btn sm ghost" data-apple>Apple Maps</a></div></div>
+</div></section>
+</div>
+<div class="band"><div class="wrap"><h3>Готові записатися?</h3><div class="cta"><a class="btn" data-tel-btn>📞 Зателефонувати</a><a class="btn tg" data-tg>Telegram</a><a class="btn vb" data-vb>Viber</a></div></div></div>
+</main>
+
+<footer><div class="wrap"><span>© 2026 VAG Service. Кривий Ріг.</span><span>Ремонт ходової · двигуни · 3D розвал · вібростенд · запчастини</span></div></footer>
+
+<div class="dock"><a class="btn sm" data-tel-btn>📞 Дзвонити</a><a class="btn sm tg" data-tg>Telegram</a><a class="btn sm vb" data-vb>Viber</a></div>
+<div class="toast" id="toast"></div>
+
+<script>
+var CFG={phone:"+380971201110",phoneView:"+38 (097) 120-11-10",tg:"Slinesto",address:"Кривий Ріг, вул. Низова, 1",lat:47.945226,lng:33.400623,message:"Добрий день! Хочу записатися на сервіс. Авто: [марка, модель, рік]. Зручний день і час: "};
+var $=function(s){return document.querySelectorAll(s)};
+function each(s,f){Array.prototype.forEach.call($(s),f)}
+var enc=encodeURIComponent;
+function msg(){var n=document.getElementById('n').value.trim(),c=document.getElementById('c').value.trim(),m=CFG.message;if(c)m=m.replace("[марка, модель, рік]",c);if(n)m=m.replace("Добрий день!","Добрий день! Мене звати "+n+".");return m}
+function toast(t){var e=document.getElementById('toast');e.textContent=t;e.style.display='block';setTimeout(function(){e.style.display='none'},7000)}
+each('[data-addr]',function(e){e.textContent=CFG.address});
+each('[data-tel]',function(e){e.href="tel:"+CFG.phone;e.textContent=CFG.phoneView});
+each('[data-tel-btn]',function(e){e.href="tel:"+CFG.phone});
+var ll=CFG.lat+","+CFG.lng;
+each('[data-route]',function(e){e.href="https://www.google.com/maps/dir/?api=1&destination="+ll+"&travelmode=driving";e.target="_blank";e.rel="noopener"});
+each('[data-waze]',function(e){e.href="https://waze.com/ul?ll="+ll+"&navigate=yes";e.target="_blank";e.rel="noopener"});
+each('[data-apple]',function(e){e.href="https://maps.apple.com/?daddr="+ll+"&dirflg=d";e.target="_blank";e.rel="noopener"});
+function tgLink(){return"https://t.me/"+CFG.tg+"?text="+enc(msg())}
+each('[data-tg],[data-tg-form]',function(e){e.href=tgLink();e.target="_blank";e.rel="noopener";e.addEventListener('click',function(){e.href=tgLink()})});
+each('[data-vb]',function(e){e.href="viber://chat?number="+enc(CFG.phone);e.addEventListener('click',function(){try{navigator.clipboard.writeText(msg());toast("✅ Текст запису скопійовано. У Viber натисніть на поле повідомлення → «Вставити».")}catch(x){}})});
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+each('.rv',function(e){io.observe(e)});
+
+(function(){
+var pages=['home','service','alignment','vibro','parts','contacts'],T={home:'VAG Service — автосервіс ВАГ у Кривому Розі',service:'Автосервіс: ремонт ходової та двигунів VAG',alignment:'3D розвал-сходження від 600 грн — VAG Service',vibro:'Вібростенд: перевірка підвіски — VAG Service',parts:'Запчастини VAG: оригінал і аналоги',contacts:'Контакти та запис — VAG Service'};
+function route(){var h=location.hash.slice(1);if(pages.indexOf(h)<0)h='home';each('.page',function(p){p.classList.toggle('on',p.id===h)});each('nav a',function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+h)});document.title=T[h];window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);route();
+var pre=document.getElementById('pre');if(!pre)return;
+var seen=false;try{seen=sessionStorage.getItem('pre')}catch(e){}
+if(seen){pre.remove();return}
+document.body.classList.add('ld');
+function done(){if(pre.classList.contains('out'))return;pre.classList.add('out');document.body.classList.remove('ld');setTimeout(function(){pre.remove()},800);try{sessionStorage.setItem('pre','1')}catch(e){}}
+var g=document.getElementById('ticks'),h='';
+function P(a,r){a=a*Math.PI/180;return[100+r*Math.cos(a),100+r*Math.sin(a)]}
+for(var i=0;i<=40;i++){var a=135+270*i/40,M=i%5==0,p=P(a,M?72:78),q=P(a,86),c=i>=32?'rz':'';h+='<line class="'+c+'" x1="'+p[0]+'" y1="'+p[1]+'" x2="'+q[0]+'" y2="'+q[1]+'" stroke-width="'+(M?2.5:1)+'"/>';if(M){var t=P(a,60);h+='<text class="'+c+'" x="'+t[0]+'" y="'+(t[1]+3)+'" text-anchor="middle">'+(i/5)+'</text>'}}
+g.innerHTML=h;
+var D=matchMedia('(prefers-reduced-motion:reduce)').matches?500:2300,t0=null,n=document.getElementById('needle'),v=document.getElementById('pv');
+function e(x){return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2}
+function f(ts){if(!t0)t0=ts;var x=Math.min((ts-t0)/D,1),y=e(x);n.setAttribute('transform','rotate('+(135+270*y)+' 100 100)');v.textContent=Math.round(y*100);if(x<1)requestAnimationFrame(f);else setTimeout(done,350)}
+requestAnimationFrame(f);setTimeout(done,5000);
+})();
+</script>
+</body>
+</html>
